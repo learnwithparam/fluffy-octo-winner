@@ -1,7 +1,7 @@
 # RAG Fundamentals Workshop
 
 ## Objective
-By the end, you have a small helper for a made-up restaurant, Green Bites. It finds the right facts for a question and answers from them. It shows which facts it used. Code checks each answer, and the helper says "I don't know." when the facts do not cover the question.
+By the end, you have a small helper for a made-up restaurant, Green Bites. It finds the right facts for a question and answers from them. It shows which facts it used. Code checks each answer, and the helper says that it does not know. when the facts do not cover the question.
 
 You build it in six short notebooks, one idea at a time.
 
@@ -140,4 +140,4 @@ If you change the embedding model, the number of numbers can change too. Noteboo
 ## Where to go next
 - Take the free course that goes with this workshop: [RAG Fundamentals on learnwithparam.com](https://www.learnwithparam.com/classic/rag-fundamentals).
 - Try the tasks and questions at the end of each notebook.
-- Add your own facts to notebook 04, then ask questions they do not cover. Watch the check say "I don't know."
+- Add your own facts to notebook 04, then ask questions they do not cover. Watch the check say that it does not know.
